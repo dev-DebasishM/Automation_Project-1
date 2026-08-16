@@ -9,5 +9,5 @@ folder = h/"Downloads"
 for files in folder.iterdir():
     if files.is_file() and files.suffix.lower() == '.img' :
         shutil.move(files, folder/"images")
-    elif files.is_file() and files.suffix.lower() == '.docx':
+    elif files.is_file() and files.suffix.lower() == '.pdf':
         shutil.move(files, folder/"pdfdocs")

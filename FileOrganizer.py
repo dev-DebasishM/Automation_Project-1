@@ -7,7 +7,7 @@ folder = h/"Downloads"
 (folder/"pdfdocs").mkdir(exist_ok=True)
 (folder/"images").mkdir(exist_ok=True)
 for files in folder.iterdir():
-    if files.is_file() and files.suffix.lower() == '.png' :
+    if files.is_file() and files.suffix.lower() == '.img' :
         shutil.move(files, folder/"images")
     elif files.is_file() and files.suffix.lower() == '.pdf':
         shutil.move(files, folder/"pdfdocs")

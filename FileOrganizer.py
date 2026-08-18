@@ -1,4 +1,4 @@
-import shutil
+cimport shutil
 from pathlib import Path
 
 

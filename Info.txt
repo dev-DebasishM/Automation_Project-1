@@ -1,0 +1,1 @@
+The File Organizer script is an automation script to organize Image, Documents, Audio, Video, Code files in the Downloads Folder in separate folders of their own category.

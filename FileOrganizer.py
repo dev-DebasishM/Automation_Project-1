@@ -23,4 +23,15 @@ for files in folder.iterdir():
         continue
     else:
         if files.suffix.lower() in image_extensions:
-            shutil.move
+            shutil.move(files, folder/"Images")
+        if files.suffix.lower() in doc_extensions:
+            shutil.move(files, folder/"Documents")
+        if files.suffix.lower() in video_extensions:
+            shutil.move(files, folder/"Videos")
+        if files.suffix.lower() in audio_extensions:
+            shutil.move(files, folder/"Audio")
+        if files.suffix.lower() in codesource_extensions:
+            shutil.move(files, folder/"Codes Source")
+        if files.suffix.lower() in file_extensions:
+            shutil.move(files, folder/"Files")
+        
